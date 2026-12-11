@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Moven | باكدج الجيم الكاملة — Gear Up for Every Move</title>
+  <meta name="description" content="باكدج Moven الكاملة: شنطة جيم، شداد، حبل نط وشيكر في طلب واحد. شحن لكل محافظات مصر والدفع عند الاستلام.">
+  <meta name="theme-color" content="#2B40F5">
+  <meta property="og:title" content="Moven — باكدج الجيم الكاملة">
+  <meta property="og:description" content="شنطة + شداد + حبل نط + شيكر. Gear Up for Every Move.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="preload" href="assets/fonts/Tajawal-Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/Poppins-BoldItalic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- شعار المشروع (بيتعاد استخدامه) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bolt" viewBox="0 0 145.74 261.9">
+    <polygon points="145.74 0 89.82 93.23 129.61 84.97 76.87 151.96 111.32 148.16 0 261.9 54.31 176.65 15.28 178.82 64.53 116.7 31.73 121.28 145.74 0"/>
+    <circle cx="61.93" cy="40.51" r="18.04"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 9h4l3 3.5V16h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></g></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-6l-6 6 6 6"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.8-1.3a.5.5 0 000-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 12 12 0 004.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.2-.2-.4-.3z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></g></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 00-2.3-.1c-2.3 0-3.9 1.4-3.9 4V10.5H7.8v3h2.6V21z"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4 3.8v3a7 7 0 01-4-1.3v6.3A5.8 5.8 0 1110.8 9v3.1a2.8 2.8 0 102 2.7V3z"/></symbol>
+</svg>
+
+<!-- ============ ANNOUNCEMENT BAR ============ -->
+<div class="announce" aria-label="عروض">
+  <div class="announce__track">
+    <span>الدفع عند الاستلام</span><i>⚡</i><span>شحن لكل محافظات مصر</span><i>⚡</i><span class="en">GEAR UP FOR EVERY MOVE</span><i>⚡</i><span>بنأكد معاك بالتليفون قبل الشحن</span><i>⚡</i>
+    <span>الدفع عند الاستلام</span><i>⚡</i><span>شحن لكل محافظات مصر</span><i>⚡</i><span class="en">GEAR UP FOR EVERY MOVE</span><i>⚡</i><span>بنأكد معاك بالتليفون قبل الشحن</span><i>⚡</i>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="top">
+  <div class="container header__in">
+    <nav class="nav" aria-label="القائمة">
+      <a href="#package">الباكدج</a>
+      <a href="#gallery">الصور</a>
+      <a href="#reviews" data-reviews-link>آراء العملاء</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="logo" href="#top" aria-label="Moven — الرئيسية">
+      <svg class="logo__icon"><use href="#bolt"/></svg>
+      <span class="logo__word">MOVEN</span>
+    </a>
+    <div class="header__end">
+      <button class="btn btn--primary btn--sm" data-order>اطلب دلوقتي</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__media" data-slides>
+      <picture class="is-active">
+        <source media="(max-width: 700px)" srcset="assets/img/hero-2-1000.webp">
+        <img src="assets/img/hero-2.webp" alt="باكدج Moven: شنطة جيم وشيكر وشداد وحبل نط على ملعب أزرق" width="2000" height="1125" fetchpriority="high">
+      </picture>
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/img/hero-1-1000.webp">
+        <img src="assets/img/hero-1.webp" alt="" width="2000" height="1125" loading="lazy">
+      </picture>
+    </div>
+
+    <div class="container hero__in">
+      <div class="hero__text">
+        <span class="tag tag--glass">باكدج الجيم الكاملة · 4 قطع</span>
+        <h1 class="hero__title en">
+          <span>GEAR UP</span>
+          <span class="outline">FOR EVERY</span>
+          <span>MOVE.</span>
+        </h1>
+        <span class="hero__rule" aria-hidden="true"></span>
+        <p class="hero__ar">جهّز نفسك لكل حركة.</p>
+        <p class="hero__lead">شنطة + شداد + حبل نط + شيكر — في باكدج واحدة، بسعر على قد الإيد.</p>
+
+        <div class="hero__buy">
+          <button class="btn btn--white btn--xl" data-order>
+            اطلب الباكدج
+            <span class="btn__price"><b class="en" data-price></b> ج.م</span>
+          </button>
+          <a class="btn btn--ghost btn--xl" href="#package">شوف القطع</a>
+        </div>
+        <ul class="hero__trust">
+          <li><svg class="ico"><use href="#i-cash"/></svg> الدفع عند الاستلام</li>
+          <li><svg class="ico"><use href="#i-truck"/></svg> شحن لكل المحافظات</li>
+        </ul>
+      </div>
+
+      <div class="hero__dots" data-dots>
+        <button class="is-active en" aria-label="صورة 1">01</button>
+        <button class="en" aria-label="صورة 2">02</button>
+      </div>
+    </div>
+
+    <div class="spin-badge" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <defs><path id="circ" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs>
+        <text><textPath href="#circ" textLength="290">GEAR UP · FOR EVERY MOVE · MOVEN · </textPath></text>
+      </svg>
+      <svg class="spin-badge__bolt"><use href="#bolt"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ TAPE ============ -->
+  <div class="tape" aria-hidden="true">
+    <div class="tape__track en">
+      <span>DUFFEL BAG</span><i>⚡</i><span>LIFTING STRAPS</span><i>⚡</i><span>JUMP ROPE</span><i>⚡</i><span>SHAKER</span><i>⚡</i>
+      <span>DUFFEL BAG</span><i>⚡</i><span>LIFTING STRAPS</span><i>⚡</i><span>JUMP ROPE</span><i>⚡</i><span>SHAKER</span><i>⚡</i>
+      <span>DUFFEL BAG</span><i>⚡</i><span>LIFTING STRAPS</span><i>⚡</i><span>JUMP ROPE</span><i>⚡</i><span>SHAKER</span><i>⚡</i>
+    </div>
+  </div>
+
+  <!-- ============ WHAT'S INSIDE ============ -->
+  <section class="section" id="package">
+    <div class="container inside">
+      <div class="inside__intro">
+        <h2 class="display en">4 PIECES.<br><span class="hl">1 PACKAGE.</span></h2>
+        <span class="dash" aria-hidden="true"></span>
+        <p>كل قطعة متصممة بنفس الهوية، عشان تبان متجهّز من أول يوم.</p>
+        <button class="link-arrow" data-order>اطلب الباكدج <svg class="ico"><use href="#i-arrow"/></svg></button>
+      </div>
+
+      <div class="products">
+        <article class="product reveal">
+          <div class="tile">
+            <span class="tile__tag en">01</span>
+            <img src="assets/img/bag-1.webp" alt="شنطة جيم Moven الأسطوانية" loading="lazy" width="800" height="800">
+            <img class="alt" src="assets/img/bag-2.webp" alt="" loading="lazy" width="800" height="800">
+          </div>
+          <h3>الشنطة الأسطوانية</h3>
+          <p class="product__en en">Duffel Bag</p>
+          <p class="product__desc">مساحة واسعة، جيوب جانبية وحزام كتف بيتفك.</p>
+        </article>
+
+        <article class="product reveal">
+          <div class="tile">
+            <span class="tile__tag en">02</span>
+            <img src="assets/img/straps-1.webp" alt="شداد رفع أثقال Moven" loading="lazy" width="800" height="800">
+            <img class="alt" src="assets/img/straps-3.webp" alt="" loading="lazy" width="800" height="800">
+          </div>
+          <h3>الشداد</h3>
+          <p class="product__en en">Lifting Straps</p>
+          <p class="product__desc">تصميم رقم 8 لمسكة ثابتة في الديدلفت والسحب.</p>
+        </article>
+
+        <article class="product reveal">
+          <div class="tile">
+            <span class="tile__tag en">03</span>
+            <img src="assets/img/rope-2.webp" alt="حبل نط Moven" loading="lazy" width="800" height="800">
+            <img class="alt" src="assets/img/rope-1.webp" alt="" loading="lazy" width="800" height="800">
+          </div>
+          <h3>حبل النط</h3>
+          <p class="product__en en">Jump Rope</p>
+          <p class="product__desc">مقابض فوم مريحة، للكارديو والإحماء في أي مكان.</p>
+        </article>
+
+        <article class="product reveal">
+          <div class="tile">
+            <span class="tile__tag en">04</span>
+            <img src="assets/img/shaker-1.webp" alt="شيكر بروتين Moven" loading="lazy" width="800" height="800">
+            <img class="alt" src="assets/img/shaker-3.webp" alt="" loading="lazy" width="800" height="800">
+          </div>
+          <h3>الشيكر</h3>
+          <p class="product__en en">Shaker</p>
+          <p class="product__desc">غطا ضد التسريب وعلبة منفصلة للبروتين.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BUY BOX ============ -->
+  <section class="section section--ice section--slant" id="buy">
+    <div class="container buy">
+      <div class="buy__gallery">
+        <div class="tile tile--white buy__main">
+          <img src="assets/img/pack-2.webp" alt="كل قطع باكدج Moven" data-main width="1200" height="1200" loading="lazy">
+        </div>
+        <div class="buy__thumbs" data-thumbs>
+          <button class="is-active" data-src="assets/img/pack-2.webp" aria-label="صورة 1"><img src="assets/img/pack-2-700.webp" alt="" loading="lazy"></button>
+          <button data-src="assets/img/pack-1.webp" aria-label="صورة 2"><img src="assets/img/pack-1-700.webp" alt="" loading="lazy"></button>
+          <button data-src="assets/img/pack-3.webp" aria-label="صورة 3"><img src="assets/img/pack-3-700.webp" alt="" loading="lazy"></button>
+        </div>
+      </div>
+
+      <div class="buy__info">
+        <span class="tag">⚡ THE FULL PACKAGE</span>
+        <h2>باكدج <span class="en logo-text">MOVEN</span> الكاملة</h2>
+        <div class="price">
+          <span class="price__now en"><b data-price></b> <small>ج.م</small></span>
+          <span class="price__old en" data-old-price hidden></span>
+          <span class="cod-pill"><svg class="ico"><use href="#i-cash"/></svg> الدفع عند الاستلام</span>
+        </div>
+        <ul class="checks">
+          <li><svg class="ico"><use href="#i-check"/></svg> شنطة جيم أسطوانية</li>
+          <li><svg class="ico"><use href="#i-check"/></svg> شداد رفع أثقال (جوز)</li>
+          <li><svg class="ico"><use href="#i-check"/></svg> حبل نط بمقابض فوم</li>
+          <li><svg class="ico"><use href="#i-check"/></svg> شيكر بعلبة للبروتين</li>
+        </ul>
+        <button class="btn btn--primary btn--xl btn--block btn--glow" data-order>
+          اطلب الباكدج — الدفع عند الاستلام
+        </button>
+        <div class="perks">
+          <div><svg class="ico"><use href="#i-cash"/></svg><span>الدفع عند<br>الاستلام</span></div>
+          <div><svg class="ico"><use href="#i-truck"/></svg><span>شحن لكل<br>المحافظات</span></div>
+          <div><svg class="ico"><use href="#i-phone"/></svg><span>تأكيد<br>بالتليفون</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section" id="gallery">
+    <div class="container section__head">
+      <h2 class="display en">EVERY <span class="hl">MOVE.</span></h2>
+      <p>جيم، بوكسينج، بادل، جري أو كروس فت — الباكدج معاك في أي تمرين.</p>
+    </div>
+    <div class="gallery" data-gallery>
+      <div class="gallery__track" data-track>
+      <figure><img src="assets/img/gym.webp" alt="جيم ورفع أثقال" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/boxing.webp" alt="بوكسينج" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/padel.webp" alt="بادل" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/deadlift.webp" alt="ديدلفت" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/running.webp" alt="جري" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/crossfit.webp" alt="كروس فت" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/calisthenics.webp" alt="كاليسثنكس" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/hyrox.webp" alt="هايروكس" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/tennis.webp" alt="تنس" loading="lazy" width="900" height="1125"></figure>
+      <figure><img src="assets/img/locker.webp" alt="غرفة اللوكرز" loading="lazy" width="900" height="1125"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section section--ice" id="how">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="display en">HOW IT <span class="hl">WORKS.</span></h2>
+        <p>اطلب في أقل من دقيقة — من غير حساب ومن غير دفع أونلاين.</p>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><span class="steps__n en">01</span><h3>املا بياناتك</h3><p>اسمك ورقمك وعنوانك ومحافظتك، وهتشوف الإجمالي قبل ما تأكد.</p></li>
+        <li class="reveal"><span class="steps__n en">02</span><h3>هنكلمك نأكد</h3><p>فريقنا هيتصل بيك يأكد الطلب والعنوان قبل الشحن.</p></li>
+        <li class="reveal"><span class="steps__n en">03</span><h3>استلم وادفع</h3><p>الباكدج توصلك لحد البيت وتدفع كاش للمندوب.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section" id="reviews" data-reviews-section>
+    <div class="container">
+      <div class="section__head">
+        <h2 class="display en">REAL <span class="hl">REVIEWS.</span></h2>
+        <p>قالوا إيه عن باكدج Moven.</p>
+      </div>
+      <div class="reviews" data-reviews></div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--ice" id="faq">
+    <div class="container faq-wrap">
+      <div class="faq-wrap__head">
+        <h2 class="display en">GOT<br><span class="hl">QUESTIONS?</span></h2>
+        <span class="dash" aria-hidden="true"></span>
+        <p>أكتر أسئلة بتوصلنا. لو عندك سؤال تاني كلمنا.</p>
+      </div>
+      <div class="faq">
+        <details open><summary>هل ممكن أشتري قطعة لوحدها؟</summary><p>حاليًا بنبيع الباكدج الكاملة بس (الشنطة + الشداد + حبل النط + الشيكر)، عشان نقدملك أحسن سعر.</p></details>
+        <details><summary>الدفع إزاي؟</summary><p>الدفع كاش عند الاستلام. مش هتدفع أي حاجة غير لما الأوردر يوصلك.</p></details>
+        <details><summary>الشحن بياخد قد إيه؟</summary><p>بعد ما نأكد الطلب معاك بالتليفون، الشحن بياخد عادةً من 2 لـ 5 أيام عمل حسب محافظتك.</p></details>
+        <details><summary>مصاريف الشحن كام؟</summary><p>بتختلف حسب المحافظة، وهتشوفها بالظبط في فورم الطلب قبل ما تأكد — مفيش أي مصاريف مخفية.</p></details>
+        <details><summary>بعد ما أطلب هيحصل إيه؟</summary><p>هيوصلك رقم طلب على طول، وهنكلمك على رقمك نأكد البيانات، وبعدها الأوردر يتسلم لشركة الشحن.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final">
+    <div class="final__bg en" aria-hidden="true">MOVE.</div>
+    <div class="container final__in">
+      <h2>جاهز تبدأ؟</h2>
+      <p>الباكدج الكاملة بـ <b class="en"><span data-price></span></b> ج.م — والدفع عند الاستلام.</p>
+      <button class="btn btn--white btn--xl" data-order>اطلب الباكدج دلوقتي <svg class="ico"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__in">
+    <div>
+      <a class="logo" href="#top" aria-label="Moven">
+        <svg class="logo__icon"><use href="#bolt"/></svg>
+        <span class="logo__word">MOVEN</span>
+      </a>
+      <p class="en footer__slogan">Gear Up for Every Move.</p>
+    </div>
+    <div class="footer__links" data-social></div>
+  </div>
+  <div class="container footer__copy">© <span data-year></span> Moven. كل الحقوق محفوظة.</div>
+</footer>
+
+<!-- زرار الطلب الثابت على الموبايل -->
+<div class="sticky-cta" data-sticky aria-hidden="true">
+  <div class="sticky-cta__price"><small>الدفع عند الاستلام</small><b class="en"><span data-price></span> <small>ج.م</small></b></div>
+  <button class="btn btn--primary btn--lg btn--glow" data-order tabindex="-1">اطلب دلوقتي</button>
+</div>
+<!-- ============ ORDER MODAL ============ -->
+<div class="modal" data-modal hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="order-title">
+
+    <!-- خطوة 1: الفورم -->
+    <form class="order" data-form novalidate>
+      <div class="modal__head">
+        <h2 id="order-title">اطلب باكدج Moven</h2>
+        <button type="button" class="modal__x" data-close aria-label="إغلاق"><svg class="ico"><use href="#i-close"/></svg></button>
+      </div>
+
+      <div class="modal__body">
+        <div class="mini">
+          <img src="assets/img/pack-1-700.webp" alt="" width="64" height="64">
+          <div class="mini__txt">
+            <b>الباكدج الكاملة</b>
+            <span>شنطة + شداد + حبل نط + شيكر</span>
+          </div>
+          <div class="qty" aria-label="الكمية">
+            <button type="button" data-qty="-1" aria-label="أقل">−</button>
+            <output data-qty-val>1</output>
+            <button type="button" data-qty="1" aria-label="أكتر">+</button>
+          </div>
+        </div>
+
+        <div class="fields">
+          <label class="field field--full">
+            <span>الاسم بالكامل <i>*</i></span>
+            <input name="name" type="text" autocomplete="name" placeholder="مثال: أحمد محمد علي" required>
+            <em class="err"></em>
+          </label>
+          <label class="field">
+            <span>رقم الموبايل <i>*</i></span>
+            <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr" required>
+            <em class="err"></em>
+          </label>
+          <label class="field">
+            <span>رقم تاني <small>(اختياري)</small></span>
+            <input name="phone2" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr">
+            <em class="err"></em>
+          </label>
+          <label class="field">
+            <span>المحافظة <i>*</i></span>
+            <select name="governorate" required data-gov>
+              <option value="">اختار المحافظة</option>
+            </select>
+            <em class="err"></em>
+          </label>
+          <label class="field">
+            <span>المدينة / المنطقة <i>*</i></span>
+            <input name="city" type="text" autocomplete="address-level2" placeholder="مثال: مدينة نصر" required>
+            <em class="err"></em>
+          </label>
+          <label class="field field--full">
+            <span>العنوان بالتفصيل <i>*</i></span>
+            <textarea name="address" rows="2" autocomplete="street-address" placeholder="الشارع، رقم العمارة، الدور، الشقة، علامة مميزة" required></textarea>
+            <em class="err"></em>
+          </label>
+          <label class="field field--full">
+            <span>ملاحظات <small>(اختياري)</small></span>
+            <input name="notes" type="text" placeholder="مثلًا: أفضل وقت للاتصال">
+          </label>
+          <!-- honeypot ضد السبام -->
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        </div>
+
+        <div class="summary" aria-live="polite">
+          <div class="summary__row"><span>الباكدج × <b data-sum-qty>1</b></span><span><b data-sum-sub></b> ج.م</span></div>
+          <div class="summary__row"><span>الشحن</span><span data-sum-ship>اختار المحافظة</span></div>
+          <div class="summary__total"><span>الإجمالي</span><span><b data-sum-total></b> ج.م</span></div>
+          <p class="summary__pay"><svg class="ico"><use href="#i-cash"/></svg> الدفع كاش عند الاستلام</p>
+        </div>
+      </div>
+
+      <p class="cod-note"><svg class="ico"><use href="#i-cash"/></svg> مش هتدفع حاجة دلوقتي — الدفع كاش للمندوب لما الأوردر يوصلك</p>
+      <div class="modal__foot">
+        <button type="submit" class="btn btn--primary btn--xl btn--glow btn--confirm" data-submit>
+          <span class="btn__label">تأكيد الطلب</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="btn btn--plain" data-close>إلغاء</button>
+      </div>
+      <p class="form-error" data-form-error hidden></p>
+    </form>
+
+    <!-- خطوة 2: تم الطلب -->
+    <div class="done" data-done hidden>
+      <div class="done__icon"><svg class="ico"><use href="#i-check"/></svg></div>
+      <h2>تم استلام طلبك!</h2>
+      <p class="done__id">رقم الطلب: <b class="en" data-done-id></b></p>
+      <p>شكرًا يا <b data-done-name></b> 💙<br>هنكلمك على رقم <b class="en" data-done-phone></b> قريب جدًا عشان نأكد الطلب ونشحنه.</p>
+      <div class="summary summary--small">
+        <div class="summary__total"><span>المطلوب عند الاستلام</span><span><b data-done-total></b> ج.م</span></div>
+      </div>
+      <button type="button" class="btn btn--primary btn--lg btn--block" data-close>تمام</button>
+    </div>
+  </div>
+</div>
+
+<!-- عرض الصور -->
+<div class="lightbox" data-lightbox hidden>
+  <button class="modal__x lightbox__x" data-lb-close aria-label="إغلاق"><svg class="ico"><use href="#i-close"/></svg></button>
+  <img alt="">
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
