@@ -9,7 +9,7 @@ window.MOVEN_CONFIG = {
   price: 500,
 
   /* السعر قبل الخصم — لو مفيش خصم حقيقي سيبها null */
-  oldPrice: null,
+  oldPrice: 700,
 
   /* أقصى عدد باكدجات في الطلب الواحد */
   maxQty: 5,

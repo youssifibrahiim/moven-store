@@ -40,8 +40,8 @@
 <!-- ============ ANNOUNCEMENT BAR ============ -->
 <div class="announce" aria-label="عروض">
   <div class="announce__track">
-    <span>الدفع عند الاستلام</span><i>⚡</i><span>شحن لكل محافظات مصر</span><i>⚡</i><span class="en">GEAR UP FOR EVERY MOVE</span><i>⚡</i><span>بنأكد معاك بالتليفون قبل الشحن</span><i>⚡</i>
-    <span>الدفع عند الاستلام</span><i>⚡</i><span>شحن لكل محافظات مصر</span><i>⚡</i><span class="en">GEAR UP FOR EVERY MOVE</span><i>⚡</i><span>بنأكد معاك بالتليفون قبل الشحن</span><i>⚡</i>
+    <span data-discount hidden>الباكدج بـ <b class="en" data-price></b> بدل <s class="en" data-old-num></s> ج.م</span><i data-discount hidden>⚡</i><span>الدفع عند الاستلام</span><i>⚡</i><span>شحن لكل محافظات مصر</span><i>⚡</i><span class="en">GEAR UP FOR EVERY MOVE</span><i>⚡</i><span>بنأكد معاك بالتليفون قبل الشحن</span><i>⚡</i>
+    <span data-discount hidden>الباكدج بـ <b class="en" data-price></b> بدل <s class="en" data-old-num></s> ج.م</span><i data-discount hidden>⚡</i><span>الدفع عند الاستلام</span><i>⚡</i><span>شحن لكل محافظات مصر</span><i>⚡</i><span class="en">GEAR UP FOR EVERY MOVE</span><i>⚡</i><span>بنأكد معاك بالتليفون قبل الشحن</span><i>⚡</i>
   </div>
 </div>
 
@@ -94,7 +94,7 @@
         <div class="hero__buy">
           <button class="btn btn--white btn--xl" data-order>
             اطلب الباكدج
-            <span class="btn__price"><b class="en" data-price></b> ج.م</span>
+            <span class="btn__price"><s class="en" data-old-num data-discount hidden></s> <b class="en" data-price></b> ج.م</span>
           </button>
           <a class="btn btn--ghost btn--xl" href="#package">شوف القطع</a>
         </div>
@@ -206,6 +206,7 @@
         <div class="price">
           <span class="price__now en"><b data-price></b> <small>ج.م</small></span>
           <span class="price__old en" data-old-price hidden></span>
+          <span class="save-pill" data-discount hidden>وفّر <b class="en" data-save></b> ج.م</span>
           <span class="cod-pill"><svg class="ico"><use href="#i-cash"/></svg> الدفع عند الاستلام</span>
         </div>
         <ul class="checks">
@@ -320,7 +321,7 @@
 
 <!-- زرار الطلب الثابت على الموبايل -->
 <div class="sticky-cta" data-sticky aria-hidden="true">
-  <div class="sticky-cta__price"><small>الدفع عند الاستلام</small><b class="en"><span data-price></span> <small>ج.م</small></b></div>
+  <div class="sticky-cta__price"><small>الدفع عند الاستلام</small><b class="en"><s data-old-num data-discount hidden></s> <span data-price></span> <small>ج.م</small></b></div>
   <button class="btn btn--primary btn--lg btn--glow" data-order tabindex="-1">اطلب دلوقتي</button>
 </div>
 <!-- ============ ORDER MODAL ============ -->
@@ -392,6 +393,7 @@
 
         <div class="summary" aria-live="polite">
           <div class="summary__row"><span>الباكدج × <b data-sum-qty>1</b></span><span><b data-sum-sub></b> ج.م</span></div>
+          <div class="summary__row summary__save" data-discount hidden><span>وفّرت</span><span><b data-sum-save></b> ج.م</span></div>
           <div class="summary__row"><span>الشحن</span><span data-sum-ship>اختار المحافظة</span></div>
           <div class="summary__total"><span>الإجمالي</span><span><b data-sum-total></b> ج.م</span></div>
           <p class="summary__pay"><svg class="ico"><use href="#i-cash"/></svg> الدفع كاش عند الاستلام</p>

@@ -18,6 +18,10 @@
       el.hidden = false;
     }
   });
+  const hasDiscount = !!(C.oldPrice && C.oldPrice > C.price);
+  $$("[data-old-num]").forEach((el) => (el.textContent = hasDiscount ? fmt(C.oldPrice) : ""));
+  $$("[data-save]").forEach((el) => (el.textContent = hasDiscount ? fmt(C.oldPrice - C.price) : ""));
+  $$("[data-discount]").forEach((el) => (el.hidden = !hasDiscount));
   $("[data-year]").textContent = new Date().getFullYear();
 
   /* ---------- Reviews ---------- */
@@ -221,6 +225,7 @@
     $("[data-sum-ship]").innerHTML =
       t.ship === null ? '<span style="color:var(--muted)">اختار المحافظة</span>' : t.ship === 0 ? "مجاني" : `<b>${fmt(t.ship)}</b> ج.م`;
     $("[data-sum-total]").textContent = fmt(t.total);
+    if (hasDiscount) $("[data-sum-save]").textContent = fmt((C.oldPrice - C.price) * qty);
     $('[data-qty="-1"]').disabled = qty <= 1;
     $('[data-qty="1"]').disabled = qty >= C.maxQty;
   }

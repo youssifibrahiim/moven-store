@@ -158,6 +158,10 @@ a { color: inherit; }
 .hero__trust { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .95rem; font-weight: 700; }
 .hero__trust li { display: inline-flex; align-items: center; gap: 8px; }
 .hero__trust .ico { width: 22px; height: 22px; }
+.save-pill { display: inline-flex; align-items: center; gap: 4px; align-self: center; font-size: .85rem; font-weight: 800; color: #fff; background: var(--blue); padding: 6px 12px; border-radius: 999px; }
+.btn__price s, .sticky-cta__price s { font-size: .78em; font-weight: 500; font-style: normal; opacity: .6; margin-inline-end: 2px; }
+.announce s { opacity: .8; }
+.summary__row.summary__save span { color: var(--blue); font-weight: 700; }
 .cod-pill { display: inline-flex; align-items: center; gap: 6px; align-self: center; font-size: .85rem; font-weight: 700; color: var(--blue); background: rgba(43,64,245,.08); padding: 6px 12px; border-radius: 999px; }
 .cod-pill .ico { width: 18px; height: 18px; }
 .cod-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0; padding: 10px 20px; background: var(--ice); color: var(--blue); font-size: .88rem; font-weight: 700; text-align: center; border-top: 1px solid var(--line); }
