@@ -1,6 +1,6 @@
 /* =========================================================
    MOVEN — Store styles (v2)
-   Palette: #2B40F5 (blue) · #F1F8FA (ice) · white · black text
+   Palette: #0049FD (blue) · #F1F8FA (ice) · white · black text
    Type:    Poppins (English, italic display) · Tajawal (Arabic)
    ========================================================= */
 
@@ -16,8 +16,8 @@
 @font-face { font-family: "Poppins"; src: url(../assets/fonts/Poppins-ExtraBoldItalic.woff) format("woff"); font-weight: 800; font-style: italic; font-display: swap; }
 
 :root {
-  --blue: #2B40F5;
-  --blue-d: #1f33e0;
+  --blue: #0049FD;
+  --blue-d: #003CD6;
   --ice: #F1F8FA;
   --ice-2: #E6EFF3;
   --white: #fff;
@@ -29,7 +29,7 @@
   --radius: 20px;
   --radius-sm: 12px;
   --shadow: 0 18px 40px -22px rgba(11, 13, 23, .28);
-  --shadow-blue: 0 14px 30px -12px rgba(43, 64, 245, .6);
+  --shadow-blue: 0 14px 30px -12px rgba(0, 73, 253, .6);
   --header-h: 64px;
   --slant: 4vw;
 
@@ -69,7 +69,7 @@ a { color: inherit; }
 .tag {
   display: inline-flex; align-items: center; gap: 6px;
   font-family: var(--en); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
-  color: var(--blue); background: rgba(43, 64, 245, .08); padding: .45em 1em; border-radius: 999px;
+  color: var(--blue); background: rgba(0, 73, 253, .08); padding: .45em 1em; border-radius: 999px;
 }
 .tag--glass { font-family: var(--ar); letter-spacing: 0; font-size: .85rem; color: #fff; background: rgba(255,255,255,.16); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.25); }
 
@@ -84,7 +84,7 @@ a { color: inherit; }
   -webkit-tap-highlight-color: transparent;
 }
 .btn:active { transform: scale(.97); }
-.btn:focus-visible { outline: 3px solid #9fb0ff; outline-offset: 3px; }
+.btn:focus-visible { outline: 3px solid #99B6FF; outline-offset: 3px; }
 .btn--sm { --h: 40px; font-size: .92rem; padding: 0 1.15em; }
 .btn--lg { --h: 54px; font-size: 1.05rem; }
 .btn--xl { --h: 60px; font-size: 1.12rem; padding: 0 1.8em; }
@@ -97,15 +97,15 @@ a { color: inherit; }
 .btn--ghost:hover { background: #fff; color: var(--blue); border-color: #fff; }
 .btn--plain { background: transparent; color: var(--muted); font-weight: 500; }
 .btn--plain:hover { color: var(--black); background: var(--ice); }
-.btn__price { direction: rtl; unicode-bidi: isolate; font-weight: 800; font-style: italic; font-size: .9em; padding-inline-start: .7em; border-inline-start: 2px solid rgba(43,64,245,.2); }
+.btn__price { direction: rtl; unicode-bidi: isolate; font-weight: 800; font-style: italic; font-size: .9em; padding-inline-start: .7em; border-inline-start: 2px solid rgba(0, 73, 253,.2); }
 .btn .ico { transition: transform .2s; }
 .btn:hover .ico { transform: translateX(-4px); }
 
 .btn--glow { position: relative; isolation: isolate; }
 .btn--glow::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; animation: pulse 2.2s ease-out infinite; }
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(43, 64, 245, .5); }
-  70%, 100% { box-shadow: 0 0 0 16px rgba(43, 64, 245, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(0, 73, 253, .5); }
+  70%, 100% { box-shadow: 0 0 0 16px rgba(0, 73, 253, 0); }
 }
 
 .link-arrow {
@@ -161,8 +161,7 @@ a { color: inherit; }
 .save-pill { display: inline-flex; align-items: center; gap: 4px; align-self: center; font-size: .85rem; font-weight: 800; color: #fff; background: var(--blue); padding: 6px 12px; border-radius: 999px; }
 .btn__price s, .sticky-cta__price s { font-size: .78em; font-weight: 500; font-style: normal; opacity: .6; margin-inline-end: 2px; }
 .announce s { opacity: .8; }
-.summary__row.summary__save span { color: var(--blue); font-weight: 700; }
-.cod-pill { display: inline-flex; align-items: center; gap: 6px; align-self: center; font-size: .85rem; font-weight: 700; color: var(--blue); background: rgba(43,64,245,.08); padding: 6px 12px; border-radius: 999px; }
+.cod-pill { display: inline-flex; align-items: center; gap: 6px; align-self: center; font-size: .85rem; font-weight: 700; color: var(--blue); background: rgba(0, 73, 253,.08); padding: 6px 12px; border-radius: 999px; }
 .cod-pill .ico { width: 18px; height: 18px; }
 .cod-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0; padding: 10px 20px; background: var(--ice); color: var(--blue); font-size: .88rem; font-weight: 700; text-align: center; border-top: 1px solid var(--line); }
 .cod-note .ico { width: 20px; height: 20px; flex: none; }
@@ -352,7 +351,7 @@ a { color: inherit; }
 }
 .field input::placeholder, .field textarea::placeholder { color: #9aa2b1; }
 .field input[dir="ltr"] { text-align: right; font-family: var(--en); }
-.field input:focus, .field select:focus, .field textarea:focus { outline: none; background: #fff; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(43,64,245,.13); }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; background: #fff; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(0, 73, 253,.13); }
 .field.invalid input, .field.invalid select, .field.invalid textarea { border-color: var(--danger); background: #fff6f6; }
 .err { font-style: normal; color: var(--danger); font-size: .82rem; }
 .err:empty { display: none; }
@@ -429,7 +428,7 @@ a { color: inherit; }
   .hero__media { position: absolute; inset: 0; aspect-ratio: auto; clip-path: none; margin: 0; }
   .hero__media img { object-position: 70% 55%; }
   /* تدرّج أزرق من الشمال عشان الكلام يتقري والمنتجات تفضل باينة يمين */
-  .hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(43,64,245,.97) 0%, rgba(43,64,245,.88) 30%, rgba(43,64,245,.35) 52%, rgba(43,64,245,0) 68%); pointer-events: none; }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(0, 73, 253,.97) 0%, rgba(0, 73, 253,.88) 30%, rgba(0, 73, 253,.35) 52%, rgba(0, 73, 253,0) 68%); pointer-events: none; }
   .hero__in { padding: 70px 0 110px; display: flex; justify-content: flex-start; direction: ltr; }
   .hero__text { width: min(640px, 54%); margin-right: auto; text-align: left; }
   .hero__text > * { text-align: left; }

@@ -225,7 +225,6 @@
     $("[data-sum-ship]").innerHTML =
       t.ship === null ? '<span style="color:var(--muted)">اختار المحافظة</span>' : t.ship === 0 ? "مجاني" : `<b>${fmt(t.ship)}</b> ج.م`;
     $("[data-sum-total]").textContent = fmt(t.total);
-    if (hasDiscount) $("[data-sum-save]").textContent = fmt((C.oldPrice - C.price) * qty);
     $('[data-qty="-1"]').disabled = qty <= 1;
     $('[data-qty="1"]').disabled = qty >= C.maxQty;
   }
